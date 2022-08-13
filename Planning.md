@@ -1,6 +1,6 @@
 Rough targets:
 
-v0.1.0
+## v0.1.0
 
 ```
 log-cli view sample.log —keyword module2 —-date-range “2022-01-02::2022-01-02”
@@ -13,7 +13,7 @@ ln23: 2022-01-02 05:00:00,0 [info] module7  Message Subject: Text for a message.
 ln24: 2022-01-02 06:00:00,0 [info] module6  Message Subject: Text for a message.
 ```
 
-v0.2.0
+## v0.2.0
 
 ```
 log-cli view sample.log

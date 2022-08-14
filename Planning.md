@@ -2,6 +2,8 @@ Rough targets:
 
 ## v0.1.0
 
+Basic session-less command line parsing. Implements the `view` subcommand.
+
 ```
 log-cli view sample.log —keyword module2 —-date-range “2022-01-02::2022-01-02”
 
@@ -14,6 +16,8 @@ ln24: 2022-01-02 06:00:00,0 [info] module6  Message Subject: Text for a message.
 ```
 
 ## v0.2.0
+
+Turns the `view` subcommand into an interactive cli session. Implements more granular operations.
 
 ```
 log-cli view sample.log
